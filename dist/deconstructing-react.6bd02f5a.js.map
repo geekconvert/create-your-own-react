@@ -1,0 +1,1 @@
+{"mappings":"AAAA,MAAMA,KAAE,WAAA,GAAGC,MAAAC,aAAA,CAAA,MAAA,MAAI;AAEfC,QAAQC,GAAG,CAACJ","sources":["App.js"],"sourcesContent":["const h1 = <h1>Hello world</h1>;\n\nconsole.log(h1);\n"],"names":["h1","React","createElement","console","log"],"version":3,"file":"deconstructing-react.6bd02f5a.js.map","sourceRoot":"/__parcel_source_root/"}
